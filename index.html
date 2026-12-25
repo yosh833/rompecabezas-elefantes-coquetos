@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#fde9f3">
+  <meta name="description" content="Rompecabezas de elefantes coquetos: arma nuestras fotos favoritas con musiquita linda.">
+  <title>Rompecabezas de Elefantes Coquetos 🐘&#xFE0F;💕</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🐘%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-screen="menu">
+
+  <!-- ===================== Símbolos SVG (elefante e iconos) ===================== -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="elBody" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#d5cefc"/>
+        <stop offset="1" stop-color="#b0a4ef"/>
+      </linearGradient>
+      <linearGradient id="elEar" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#e0daff"/>
+        <stop offset="1" stop-color="#b7acf3"/>
+      </linearGradient>
+      <linearGradient id="elHeart" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ffa5c6"/>
+        <stop offset="1" stop-color="#f25f96"/>
+      </linearGradient>
+      <linearGradient id="elGold" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ffe391"/>
+        <stop offset="1" stop-color="#ffbd4a"/>
+      </linearGradient>
+    </defs>
+
+    <!-- Elefantita coqueta con flor, arito y corazoncito -->
+    <symbol id="elefante" viewBox="0 0 240 240">
+      <!-- sombra -->
+      <ellipse cx="120" cy="228" rx="76" ry="8" fill="#c978a8" opacity=".26"/>
+      <!-- colita con corazoncito -->
+      <path d="M171 188 C193 184 199 170 189 160" fill="none" stroke="#b9aef3" stroke-width="7" stroke-linecap="round"/>
+      <path d="M189 151 c-4 -5 -11 -2 -11 3 c0 5 7 8 11 11 c4 -3 11 -6 11 -11 c0 -5 -7 -8 -11 -3 z" fill="#ff8fb7"/>
+      <!-- cuerpo -->
+      <ellipse cx="120" cy="186" rx="59" ry="44" fill="url(#elBody)"/>
+      <ellipse cx="120" cy="198" rx="36" ry="26" fill="#fff" opacity=".16"/>
+      <!-- patitas -->
+      <ellipse cx="83" cy="222" rx="24" ry="13" fill="#c2b9f6"/>
+      <ellipse cx="157" cy="222" rx="24" ry="13" fill="#c2b9f6"/>
+      <g fill="#fff" opacity=".85">
+        <ellipse cx="70" cy="226" rx="3.4" ry="4.2"/>
+        <ellipse cx="83" cy="228" rx="3.4" ry="4.2"/>
+        <ellipse cx="96" cy="226" rx="3.4" ry="4.2"/>
+        <ellipse cx="144" cy="226" rx="3.4" ry="4.2"/>
+        <ellipse cx="157" cy="228" rx="3.4" ry="4.2"/>
+        <ellipse cx="170" cy="226" rx="3.4" ry="4.2"/>
+      </g>
+      <!-- orejas -->
+      <g transform="rotate(-14 57 102)">
+        <ellipse cx="57" cy="102" rx="36" ry="46" fill="url(#elEar)"/>
+        <ellipse cx="60" cy="104" rx="22" ry="31" fill="#ffc6db"/>
+      </g>
+      <g transform="rotate(14 183 102)">
+        <ellipse cx="183" cy="102" rx="36" ry="46" fill="url(#elEar)"/>
+        <ellipse cx="180" cy="104" rx="22" ry="31" fill="#ffc6db"/>
+        <circle cx="190" cy="141" r="5.2" fill="url(#elGold)" stroke="#fff" stroke-width="1.8"/>
+      </g>
+      <!-- cabeza -->
+      <ellipse cx="120" cy="101" rx="62" ry="56" fill="url(#elBody)"/>
+      <ellipse cx="103" cy="70" rx="27" ry="13" fill="#fff" opacity=".22" transform="rotate(-20 103 70)"/>
+      <!-- cachetes -->
+      <ellipse cx="82" cy="120" rx="11" ry="6.5" fill="#ff8fb7" opacity=".6"/>
+      <ellipse cx="158" cy="120" rx="11" ry="6.5" fill="#ff8fb7" opacity=".6"/>
+      <!-- ojitos -->
+      <ellipse cx="95" cy="101" rx="7.6" ry="8.8" fill="#472c52"/>
+      <ellipse cx="143" cy="101" rx="7.6" ry="8.8" fill="#472c52"/>
+      <circle cx="97.6" cy="97.6" r="2.7" fill="#fff"/>
+      <circle cx="145.6" cy="97.6" r="2.7" fill="#fff"/>
+      <circle cx="92.4" cy="104.6" r="1.4" fill="#fff" opacity=".85"/>
+      <circle cx="140.4" cy="104.6" r="1.4" fill="#fff" opacity=".85"/>
+      <!-- pestañitas -->
+      <g fill="none" stroke="#472c52" stroke-width="2.4" stroke-linecap="round">
+        <path d="M87 96 l-5 -4"/>
+        <path d="M103 92.5 l1.5 -5"/>
+        <path d="M151 96 l5 -4"/>
+        <path d="M135 92.5 l-1.5 -5"/>
+      </g>
+      <!-- trompa -->
+      <path d="M121 114 C114 130 114 146 127 154 C137 160 149 154 147 142 C146 137 141 135 138 138" fill="none" stroke="#b4a9f0" stroke-width="20" stroke-linecap="round"/>
+      <path d="M117 117 C112 130 114 143 124 150" fill="none" stroke="#d9d3ff" stroke-width="5" stroke-linecap="round" opacity=".65"/>
+      <ellipse cx="139.5" cy="141.5" rx="2.4" ry="3.2" fill="#8979cf" opacity=".7" transform="rotate(-24 139.5 141.5)"/>
+      <!-- flor en la cabeza -->
+      <g transform="translate(80 51)">
+        <g fill="#ff9cc0" stroke="#fff" stroke-width="2.4">
+          <ellipse cx="0" cy="-12" rx="7.5" ry="10.5"/>
+          <ellipse cx="0" cy="-12" rx="7.5" ry="10.5" transform="rotate(72)"/>
+          <ellipse cx="0" cy="-12" rx="7.5" ry="10.5" transform="rotate(144)"/>
+          <ellipse cx="0" cy="-12" rx="7.5" ry="10.5" transform="rotate(216)"/>
+          <ellipse cx="0" cy="-12" rx="7.5" ry="10.5" transform="rotate(288)"/>
+        </g>
+        <circle r="6.6" fill="url(#elGold)" stroke="#fff" stroke-width="2.4"/>
+      </g>
+      <!-- bracitos -->
+      <ellipse cx="85" cy="186" rx="14" ry="23" fill="#c2b9f6" transform="rotate(30 85 186)"/>
+      <ellipse cx="155" cy="186" rx="14" ry="23" fill="#c2b9f6" transform="rotate(-30 155 186)"/>
+      <!-- corazoncito -->
+      <path d="M120 214 C102 201 92 191 92 180 C92 170 104 166 112 174 C115 177 118 180 120 184 C122 180 125 177 128 174 C136 166 148 170 148 180 C148 191 138 201 120 214 Z" fill="url(#elHeart)" stroke="#fff" stroke-width="3.2" stroke-linejoin="round"/>
+      <path d="M104 181 C104 176 108 173 112 175" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+    </symbol>
+
+    <!-- Iconos -->
+    <symbol id="i-back" viewBox="0 0 24 24">
+      <path d="M14.5 5 L7.5 12 L14.5 19" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-music" viewBox="0 0 24 24">
+      <path d="M9 17.5 V6.2 L19 4.2 V15.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="6.3" cy="17.6" rx="3.1" ry="2.6" fill="currentColor"/>
+      <ellipse cx="16.3" cy="15.6" rx="3.1" ry="2.6" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-music-off" viewBox="0 0 24 24">
+      <path d="M9 17.5 V6.2 L19 4.2 V15.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
+      <ellipse cx="6.3" cy="17.6" rx="3.1" ry="2.6" fill="currentColor" opacity=".55"/>
+      <ellipse cx="16.3" cy="15.6" rx="3.1" ry="2.6" fill="currentColor" opacity=".55"/>
+      <path d="M4 4 L20 20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24">
+      <path d="M2.5 12 C5.2 7 8.5 5 12 5 C15.5 5 18.8 7 21.5 12 C18.8 17 15.5 19 12 19 C8.5 19 5.2 17 2.5 12 Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+      <circle cx="12" cy="12" r="3.1" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-shuffle" viewBox="0 0 24 24">
+      <path d="M3.5 7 H7 C10 7 12 17 15 17 H20 M3.5 17 H7 C8.7 17 10.1 14.4 11.4 11.5 M14 9.2 C14.4 8.4 14.7 7.6 15 7 H20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M17.5 4 L20.5 7 L17.5 10 M17.5 14 L20.5 17 L17.5 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12.5" r="8.2" fill="none" stroke="currentColor" stroke-width="2.2"/>
+      <path d="M12 8 V12.7 L15 14.4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M9.5 2.6 H14.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-moves" viewBox="0 0 24 24">
+      <path d="M4 8.5 H18.5 L15 5 M20 15.5 H5.5 L9 19" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-pieces" viewBox="0 0 24 24">
+      <rect x="4" y="4" width="7" height="7" rx="2.2" fill="currentColor"/>
+      <rect x="13" y="4" width="7" height="7" rx="2.2" fill="currentColor" opacity=".65"/>
+      <rect x="4" y="13" width="7" height="7" rx="2.2" fill="currentColor" opacity=".65"/>
+      <rect x="13" y="13" width="7" height="7" rx="2.2" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24">
+      <path d="M12 2.4 L14.9 8.3 L21.4 9.3 L16.7 13.9 L17.8 20.4 L12 17.3 L6.2 20.4 L7.3 13.9 L2.6 9.3 L9.1 8.3 Z" fill="currentColor" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24">
+      <path d="M12 20.5 C8 17.3 3.2 13.6 3.2 9.2 C3.2 6.3 5.5 4.2 8.1 4.2 C9.7 4.2 11.2 5.1 12 6.5 C12.8 5.1 14.3 4.2 15.9 4.2 C18.5 4.2 20.8 6.3 20.8 9.2 C20.8 13.6 16 17.3 12 20.5 Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24">
+      <path d="M12 1.8 C12.9 7.1 14.6 9.1 20.6 10.2 C15.4 11.2 13.3 13.3 12 19 C10.7 13.3 8.6 11.2 3.4 10.2 C9.4 9.1 11.1 7.1 12 1.8 Z" fill="currentColor"/>
+      <path d="M19 15.5 C19.4 17.4 20 18 21.7 18.4 C20.2 18.8 19.5 19.5 19 21.3 C18.5 19.5 17.8 18.8 16.3 18.4 C18 18 18.6 17.4 19 15.5 Z" fill="currentColor" opacity=".8"/>
+    </symbol>
+    <symbol id="i-flower" viewBox="0 0 24 24">
+      <g fill="currentColor">
+        <ellipse cx="12" cy="5.4" rx="3.3" ry="4.4"/>
+        <ellipse cx="12" cy="5.4" rx="3.3" ry="4.4" transform="rotate(72 12 12)"/>
+        <ellipse cx="12" cy="5.4" rx="3.3" ry="4.4" transform="rotate(144 12 12)"/>
+        <ellipse cx="12" cy="5.4" rx="3.3" ry="4.4" transform="rotate(216 12 12)"/>
+        <ellipse cx="12" cy="5.4" rx="3.3" ry="4.4" transform="rotate(288 12 12)"/>
+      </g>
+      <circle cx="12" cy="12" r="3.4" fill="#fff" opacity=".9"/>
+    </symbol>
+  </svg>
+
+  <!-- ===================== Fondo decorativo ===================== -->
+  <div class="bg-dots" aria-hidden="true"></div>
+  <div class="ambient" aria-hidden="true">
+    <svg class="amb a1" viewBox="0 0 24 24"><use href="#i-heart"/></svg>
+    <svg class="amb a2" viewBox="0 0 24 24"><use href="#i-sparkle"/></svg>
+    <svg class="amb a3" viewBox="0 0 24 24"><use href="#i-flower"/></svg>
+    <svg class="amb a4" viewBox="0 0 24 24"><use href="#i-heart"/></svg>
+    <svg class="amb a5" viewBox="0 0 24 24"><use href="#i-sparkle"/></svg>
+    <svg class="amb a6" viewBox="0 0 24 24"><use href="#i-flower"/></svg>
+    <svg class="amb a7" viewBox="0 0 24 24"><use href="#i-heart"/></svg>
+    <svg class="amb a8" viewBox="0 0 24 24"><use href="#i-sparkle"/></svg>
+    <svg class="amb a9" viewBox="0 0 24 24"><use href="#i-heart"/></svg>
+    <svg class="amb a10" viewBox="0 0 24 24"><use href="#i-flower"/></svg>
+  </div>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <main class="app">
+
+    <!-- ===================== MENÚ ===================== -->
+    <section id="screen-menu" class="screen screen-menu active" aria-label="Menú principal">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-chip" aria-hidden="true">
+            <svg viewBox="0 0 240 240"><use href="#elefante"/></svg>
+          </span>
+          <div class="brand-text">
+            <span class="brand-kicker">Elefantes coquetos</span>
+            <span class="brand-name">Jueguitos tiernos</span>
+          </div>
+        </div>
+        <button type="button" class="round-btn sound-btn" id="soundBtnMenu" aria-label="Activar o desactivar la música" aria-pressed="true" title="Música">
+          <svg class="ico-on" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-music"/></svg>
+          <svg class="ico-off" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-music-off"/></svg>
+        </button>
+      </header>
+
+      <div class="hero-copy">
+        <h1 class="hero-title">Rompecabezas</h1>
+        <p class="hero-sub">de elefantes coquetos <span aria-hidden="true">💕</span></p>
+      </div>
+
+      <div class="hero">
+        <div class="hero-elefante" aria-hidden="true">
+          <svg viewBox="0 0 240 240"><use href="#elefante"/></svg>
+        </div>
+        <div class="bubble" id="bubble">
+          <p id="bubbleText">¡Hola, coqueta! Elige nivel y foto 🐘&#xFE0F;💗</p>
+        </div>
+      </div>
+
+      <section class="panel" aria-labelledby="titleLevel">
+        <h2 class="section-title" id="titleLevel">
+          <span class="step" aria-hidden="true">1</span> Elige tu nivel
+          <small id="levelHint">3 × 3 · 9 piezas</small>
+        </h2>
+        <div class="difficulty" id="difficulty" role="group" aria-label="Nivel de dificultad"></div>
+      </section>
+
+      <section class="panel" aria-labelledby="titlePhoto">
+        <h2 class="section-title" id="titlePhoto">
+          <span class="step" aria-hidden="true">2</span> Elige tu foto
+          <small>toca una fotito</small>
+        </h2>
+        <div class="photos" id="photos" role="group" aria-label="Elige una foto"></div>
+      </section>
+
+      <button type="button" class="btn btn-primary btn-play" id="playBtn">
+        <span>¡A jugar!</span>
+        <span class="btn-heart" aria-hidden="true">💕</span>
+      </button>
+
+      <p class="hint">
+        <svg class="hint-ico" viewBox="0 0 240 240" aria-hidden="true"><use href="#elefante"/></svg>
+        Arrastra las piecitas o toca dos para cambiarlas
+      </p>
+    </section>
+
+    <!-- ===================== JUEGO ===================== -->
+    <section id="screen-game" class="screen screen-game" aria-label="Rompecabezas">
+      <header class="game-top">
+        <button type="button" class="round-btn" id="backBtn" aria-label="Volver al menú" title="Volver al menú">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-back"/></svg>
+        </button>
+        <div class="game-title">
+          <strong id="gamePhotoName">Retrato coqueto</strong>
+          <small id="gameDiffLabel">Fácil · 3 × 3</small>
+        </div>
+        <button type="button" class="round-btn sound-btn" id="soundBtnGame" aria-label="Activar o desactivar la música" aria-pressed="true" title="Música">
+          <svg class="ico-on" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-music"/></svg>
+          <svg class="ico-off" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-music-off"/></svg>
+        </button>
+      </header>
+
+      <div class="stats" aria-live="off">
+        <div class="stat">
+          <span class="stat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-clock"/></svg></span>
+          <div><small>Tiempo</small><strong id="timeVal">00:00</strong></div>
+        </div>
+        <div class="stat">
+          <span class="stat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-moves"/></svg></span>
+          <div><small>Movimientos</small><strong id="movesVal">0</strong></div>
+        </div>
+        <div class="stat">
+          <span class="stat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-pieces"/></svg></span>
+          <div><small>Piezas</small><strong id="piecesVal">0/9</strong></div>
+        </div>
+      </div>
+
+      <div class="board-area">
+        <p class="cheer" id="cheer" aria-live="polite">Mezclando piecitas… 🔀</p>
+        <div class="board-frame" id="boardFrame">
+          <div class="board" id="board" data-n="3" role="application" aria-label="Tablero del rompecabezas. Arrastra una pieza o toca dos piezas para intercambiarlas."></div>
+          <div class="preview" id="preview" aria-hidden="true">
+            <img id="previewImg" src="assets/foto-1.jpg" alt="Foto completa del rompecabezas" draggable="false">
+            <span class="preview-tag">✨ Así es completa ✨</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button type="button" class="btn btn-soft" id="peekBtn" aria-label="Mantén presionado para ver la foto completa">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-eye"/></svg>
+          <span>Mantén para ver</span>
+        </button>
+        <button type="button" class="btn btn-soft" id="shuffleBtn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-shuffle"/></svg>
+          <span>Mezclar</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== MODAL DE VICTORIA ===================== -->
+  <div class="modal" id="winModal" aria-hidden="true" hidden>
+    <div class="modal-backdrop"></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="winTitle" aria-describedby="winMsg">
+      <div class="modal-elefante" aria-hidden="true">
+        <svg viewBox="0 0 240 240"><use href="#elefante"/></svg>
+      </div>
+      <p class="modal-kicker">¡Rompecabezas completado!</p>
+      <h2 id="winTitle">¡Lo lograste, coqueta!</h2>
+      <div class="stars" id="winStars" aria-label="3 de 3 estrellas">
+        <svg class="star" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg>
+        <svg class="star star-mid" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg>
+        <svg class="star" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg>
+      </div>
+      <p class="win-msg" id="winMsg">¡Perfecto! Manos de hada y vista de águila.</p>
+      <div class="win-stats">
+        <div><small>Tiempo</small><strong id="winTime">00:00</strong></div>
+        <div><small>Movimientos</small><strong id="winMoves">0</strong></div>
+        <div><small>Nivel</small><strong id="winLevel">3 × 3</strong></div>
+      </div>
+      <p class="win-record" id="winRecord">🏆 ¡Nuevo récord personal!</p>
+      <div class="win-actions">
+        <button type="button" class="btn btn-primary btn-again" id="againBtn"><span>Otra vez</span> <span aria-hidden="true">💕</span></button>
+        <button type="button" class="btn btn-soft btn-menu" id="menuBtn">Elegir otra foto</button>
+      </div>
+    </div>
+  </div>
+
+  <noscript>
+    <p style="text-align:center;padding:24px;font-family:sans-serif">Este jueguito necesita JavaScript activado para funcionar 🐘&#xFE0F;</p>
+  </noscript>
+
+  <script src="audio.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

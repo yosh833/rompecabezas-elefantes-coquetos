@@ -1,0 +1,36 @@
+🐘💕 ROMPECABEZAS DE ELEFANTES COQUETOS 💕🐘
+================================================
+
+Cómo jugar
+----------
+1. Abre "index.html" en el navegador (Chrome, Edge, Safari o Firefox; se ve mejor en el celular).
+2. En el menú elige:
+   - Nivel: Fácil (3×3), Coqueto (4×4) o Reto (5×5).
+   - Foto: "Retrato coqueto", "Tardecita linda" o "Girasol y osito".
+3. Toca "¡A jugar!".
+   - Arrastra una piecita y suéltala sobre otra para cambiarlas.
+   - O toca una piecita y luego otra (queda marcada con un anillo rosa).
+   - Mantén presionado "Mantén para ver" para ver la foto completa.
+   - "Mezclar" revuelve las piezas y reinicia el tiempo.
+4. La musiquita empieza con el primer toque. El botón de la nota musical (arriba a la derecha) la enciende o la apaga.
+5. Al completar el rompecabezas salen estrellas, confeti y tu tiempo; los mejores tiempos se guardan en el navegador.
+
+Llevarlo al celular
+-------------------
+- Opción A: copia TODA la carpeta (index.html, styles.css, fonts.css, app.js, audio.js y la carpeta assets) al teléfono y abre index.html.
+- Opción B: súbela a GitHub Pages, Netlify o Vercel y abre el enlace.
+No necesita internet: las fuentes, la música y los sonidos van incluidos.
+
+Archivos
+--------
+- index.html ............ la página del juego
+- styles.css ............ estilos (rosa, lavanda, menta y dorado; elefantita coqueta)
+- fonts.css ............. tipografías incrustadas (Fredoka, Pacifico y Quicksand)
+- app.js ................ lógica del rompecabezas, menú, récords y confeti
+- audio.js .............. música y efectos sintetizados con Web Audio API (sin archivos de audio)
+- assets/foto-1.jpg ..... "Retrato coqueto"  (recorte cuadrado de la foto 1)
+- assets/foto-2.jpg ..... "Tardecita linda"  (recorte cuadrado de la foto 2)
+- assets/foto-3.jpg ..... "Girasol y osito"  (recorte cuadrado de la foto 3)
+- LEEME.txt ............. este archivo
+
+Las tres fotos originales se conservaron sin cambios en la carpeta.
